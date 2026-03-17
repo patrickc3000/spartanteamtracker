@@ -1,0 +1,2 @@
+# Tell GitHub that Firebase config files contain intentional API keys
+src/config/firebase.config.ts linguist-generated=true
